@@ -295,4 +295,4 @@ Este projeto foi desenvolvido para fins educacionais como parte do Bootcamp Brad
 
 ---
 
-💡 *"Educação financeira não precisa ser chata - pode ser divertida, visual e interativa!"*<img width="925" height="7047" alt="image" src="https://github.com/user-attachments/assets/fad18fc5-c358-4b0c-b45d-3b6d271748b0" />
+💡 *"Educação financeira não precisa ser chata - pode ser divertida, visual e interativa!"*
